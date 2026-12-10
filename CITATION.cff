@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite this repository."
+type: software
+title: "State Estimation and Latent World Models under Contact-Triggered Dropout"
+authors:
+  - family-names: Dos Santos
+    given-names: Arnon Bruno Ventrilho
+repository-code: "https://github.com/arnonbruno/pcp-jepa-research"
