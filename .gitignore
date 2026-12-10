@@ -57,3 +57,8 @@ Thumbs.db
 # Misc
 *.log
 .env
+.venv/
+/.experiment.pid
+/MUJOCO_LOG.TXT
+/import_times.txt
+/prof.out

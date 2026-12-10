@@ -1,0 +1,5 @@
+# Direct dependencies for the focused CPU model and statistics tests.
+torch==2.14.0+cpu
+numpy==1.26.4
+scipy==1.15.3
+pytest==8.4.2
