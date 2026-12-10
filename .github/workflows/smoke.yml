@@ -1,6 +1,7 @@
 name: CPU model and statistics smoke tests
 on:
   push:
+    branches: [master]
   pull_request:
 
 jobs:
